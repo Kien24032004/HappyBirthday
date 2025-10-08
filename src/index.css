@@ -1,0 +1,66 @@
+body {
+  overflow: hidden;
+}
+
+@keyframes spin {
+  0% { transform: translateY(0); opacity: 1; }
+  50% { transform: translateY(-30px); opacity: 0.3; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+@keyframes pull-lever {
+  0% { transform: rotate(0deg); }
+  50% { transform: rotate(20deg); }
+  100% { transform: rotate(0deg); }
+}
+.slot-number {
+  transition: all 0.1s ease-in-out;
+}
+.spinning {
+  animation: spin 0.08s infinite;
+  filter: blur(3px);
+}
+.glow {
+  box-shadow: 0 0 15px rgba(255, 255, 0, 0.9), 0 0 30px rgba(255, 255, 0, 0.7);
+}
+.slot-machine {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.slot-machine::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: inherit;
+  filter: brightness(0.8);
+  z-index: -1;
+}
+.spinning-machine {
+  animation: shake 0.1s infinite;
+}
+@keyframes shake {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(-5px); }
+  100% { transform: translateX(5px); }
+}
+.lever {
+  cursor: pointer;
+  transition: transform 0.5s ease;
+}
+.lever-pulling {
+  animation: pull-lever 0.5s ease;
+}
+.wibu-grid-left {
+  transform: perspective(500px) rotateY(30deg);
+  opacity: 0.5;
+}
+.wibu-grid-right {
+  transform: perspective(500px) rotateY(-30deg);
+  opacity: 0.5;
+}
+
+
