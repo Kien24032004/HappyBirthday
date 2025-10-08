@@ -63,7 +63,7 @@ function LuckyDrawPage() {
   const handleTrollButtonClick = () => {
     if (hasSpun) return; // Nếu đã quay rồi thì không làm gì nữa
     
-    setPopupMessage('Bị tui lừa rồi nha hihi, tìm cách quay đi nào 😉')
+    setPopupMessage('Bị tao lừa rồi nha haha, tìm cách quay đi nào 😉')
     setShowPopup(true)
   }
 
