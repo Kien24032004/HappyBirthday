@@ -49,7 +49,7 @@ function BirthdayPage({ onNavigate }) {
           CHÚC MỪNG <br /> SINH NHẬT!
         </h1>
         <p className="text-lg md:text-xl text-pink-700 mt-4">
-          Chúc người đẹp đang ở trước màn hình tuổi mới luôn xinh đẹp, tiền xài vô tận, vận may liên tục đến 🫶
+          Chúc bro đẹp zai đang ở trước màn hình tuổi mới luôn đẹp zai, tiền xài vô tận để bao nuôi anh em, vận may liên tục đến 🫶
         </p>
         <img
           ref={avatarRef}

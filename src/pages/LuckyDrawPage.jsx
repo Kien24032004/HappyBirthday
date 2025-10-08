@@ -106,10 +106,10 @@ function LuckyDrawPage() {
       {result && (
         <div className="mt-4 animate-fadeIn">
           <p className="text-xl md:text-3xl text-pink-500 font-bold mt-1">
-            Chúc mừng! Bạn nhận được {result}k! 🎉
+            Chúc mừng! Bro nhận được {result}k! 🎉
           </p>
           <p className="text-lg text-pink-700 mt-1">
-            Chiển khoản liền nè! 💸
+            Chụp lại màn hình đê chuyển khoản liền nè! 💸
           </p>
         </div>
       )}
